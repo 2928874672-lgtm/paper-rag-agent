@@ -1,0 +1,1 @@
+Multimodal foundation models have shown strong potential in medical diagnosis. By combining image information with clinical notes, these systems can improve accuracy and provide more interpretable decision support.

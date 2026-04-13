@@ -1,0 +1,1 @@
+Large language models are increasingly used in scientific literature analysis. This paper introduces a workflow for summarizing abstracts, extracting key concepts, and organizing potential research questions for graduate students.

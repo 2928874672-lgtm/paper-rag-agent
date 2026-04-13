@@ -1,0 +1,12 @@
+[
+  {
+    "source_file": "paper1.txt",
+    "chunk_id": "paper1_chunk_1",
+    "chunk_text": "Large language models are increasingly used in scientific literature analysis. This paper introduces a workflow for summarizing abstracts, extracting key concepts, and organizing potential research questions for graduate students."
+  },
+  {
+    "source_file": "paper2.txt",
+    "chunk_id": "paper2_chunk_1",
+    "chunk_text": "Multimodal foundation models have shown strong potential in medical diagnosis. By combining image information with clinical notes, these systems can improve accuracy and provide more interpretable decision support."
+  }
+]
